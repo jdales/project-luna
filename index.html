@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Luna — A TVC Rocket Build</title>
+<meta name="description" content="Project Luna: building a thrust vector controlled model rocket from scratch — documented build log, videos, and engineering skills.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand"><span class="mark">&#x1F319;</span> Project Luna</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="build-log.html">Build Log</a>
+      <a href="videos.html">Videos</a>
+      <a href="skills.html">Skills</a>
+      <a href="#about">About</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badges">
+      <span class="badge">Phase 1 of 6</span>
+      <span class="badge">Flight computer v2 in progress</span>
+      <span class="badge">Documented build &amp; video series</span>
+    </div>
+    <h1>Project Luna: steering a rocket with its own engine.</h1>
+    <p class="lead">A from-scratch build of a thrust vector controlled (TVC) model rocket — the same idea that lands orbital boosters, shrunk to the workbench. Named after my daughter Luna, and after the goal of one day landing it under its own power. This site documents every phase: the flight computer, certifications, the airframe, the gimbal, and the flights — with tips for anyone who wants to try it too.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="build-log.html">Follow the build &#8594;</a>
+      <a class="btn btn-ghost" href="videos.html">Watch the series</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="note">Author note: this is your starter site. Replace placeholder text, swap in real photos/links, and add a new build-log entry after each work session. See <code>README.md</code> for how to publish it on GitHub Pages.</div>
+
+  <!-- Project overview -->
+  <section>
+    <h2 class="section-title">The project</h2>
+    <p class="section-sub">An ambitious, multi-disciplinary engineering project documented as it happens.</p>
+    <div class="grid grid-3">
+      <div class="card"><h3>The goal</h3><p>Design, build, and fly a rocket that actively stabilizes itself by gimbaling its motor under closed-loop computer control.</p></div>
+      <div class="card"><h3>The approach</h3><p>Six phases, each producing a working artifact and a documented deliverable — from a custom flight computer to a thrust-vectoring flight.</p></div>
+      <div class="card"><h3>The why</h3><p>To learn real aerospace engineering hands-on, and to leave a clear trail others can follow and build on.</p></div>
+    </div>
+  </section>
+
+  <!-- Phase progress -->
+  <section style="margin-top:48px;">
+    <h2 class="section-title">Where things stand</h2>
+    <p class="section-sub">Live status across the six phases.</p>
+
+    <div class="phase">
+      <div class="num">1</div>
+      <div class="body"><h4>Flight computer &mdash; v1 &#8594; v2</h4><span>v1 flying; v2 redesign in Fritzing, focused on manufacturability, filmed end to end.</span></div>
+      <span class="pill wip">In progress</span>
+    </div>
+    <div class="phase">
+      <div class="num">2</div>
+      <div class="body"><h4>Certification &amp; first flights</h4><span>NAR/Tripoli L1, with the flight computer validated on a real flight.</span></div>
+      <span class="pill todo">Up next</span>
+    </div>
+    <div class="phase">
+      <div class="num">3</div>
+      <div class="body"><h4>Larger rocket build</h4><span>Bigger airframe, simulated in OpenRocket and MATLAB/Simulink, 3D-printed parts.</span></div>
+      <span class="pill todo">Planned</span>
+    </div>
+    <div class="phase">
+      <div class="num">4</div>
+      <div class="body"><h4>TVC design &amp; bench test</h4><span>Two-axis gimbal, PID control, tuned on a test stand before flight.</span></div>
+      <span class="pill todo">Planned</span>
+    </div>
+    <div class="phase">
+      <div class="num">5</div>
+      <div class="body"><h4>TVC flight test</h4><span>The flagship: flying under active thrust vector control, iterating across flights.</span></div>
+      <span class="pill todo">Planned</span>
+    </div>
+    <div class="phase">
+      <div class="num">6</div>
+      <div class="body"><h4>Propulsive landing</h4><span>The stretch goal &mdash; a controlled, powered landing. Long horizon.</span></div>
+      <span class="pill todo">Stretch</span>
+    </div>
+  </section>
+
+  <!-- Latest updates -->
+  <section style="margin-top:48px;">
+    <h2 class="section-title">Latest updates</h2>
+    <p class="section-sub">Most recent entries from the build log.</p>
+    <div class="grid grid-2">
+      <div class="card"><h3>Flight computer v1 complete</h3><p>The first flight computer is built and logging data &mdash; the baseline for the v2 iteration. <a href="build-log.html">Read more &#8594;</a></p></div>
+      <div class="card"><h3>Starting the v2 retrospective</h3><p>Reviewing v1 data to set concrete improvement targets for the manufacturable v2 board. <a href="build-log.html">Read more &#8594;</a></p></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" style="margin-top:48px;">
+    <h2 class="section-title">About</h2>
+    <p class="section-sub">Who's behind this and how to get in touch.</p>
+    <div class="card">
+      <p style="color:var(--ink);">Project Luna is named after my daughter, Luna &mdash; and after the goal of one day landing the rocket under its own power. It's a hands-on effort to learn real aerospace and control engineering, documented for anyone who wants to attempt something similar. <em>(Replace this with a short bio, your goals, and contact/links &mdash; GitHub repo, video channel, email.)</em></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>&copy; 2026 Project Luna &middot; Built and documented in the open</div>
+    <div><a href="build-log.html">Build Log</a> &middot; <a href="videos.html">Videos</a> &middot; <a href="skills.html">Skills</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
